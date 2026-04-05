@@ -1,0 +1,5 @@
+.DS_Store
+.state/
+config/credentials.json
+scripts/__pycache__/
+*.pyc

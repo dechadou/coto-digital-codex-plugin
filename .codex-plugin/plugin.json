@@ -1,0 +1,44 @@
+{
+  "name": "coto-digital",
+  "version": "0.2.0",
+  "description": "Search Coto Digital products, sign into a shopper session from a local config file, and manage a cart through MCP tools.",
+  "author": {
+    "name": "Local Plugin",
+    "email": "",
+    "url": ""
+  },
+  "homepage": "https://www.cotodigital.com.ar/",
+  "license": "UNLICENSED",
+  "keywords": [
+    "coto-digital",
+    "shopping",
+    "supermarket",
+    "cart",
+    "argentina"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Coto Digital",
+    "shortDescription": "Busca productos de Coto, inicia sesion y arma un carrito desde un LLM",
+    "longDescription": "Use Coto Digital to search the public catalog, authenticate from a local credentials file, inspect delivery options, manage a cart, and validate pre-checkout before finishing an order manually on the site.",
+    "developerName": "Local Plugin",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.cotodigital.com.ar/",
+    "privacyPolicyURL": "https://www.cotodigital.com.ar/",
+    "termsOfServiceURL": "https://www.cotodigital.com.ar/",
+    "defaultPrompt": [
+      "Busca productos en Coto y devolveme sku_id y product_id listos para el carrito",
+      "Verifica si mi archivo local de configuracion de Coto esta bien y luego inicia sesion",
+      "Mostrame mi carrito de Coto, domicilios y validacion precheckout"
+    ],
+    "brandColor": "#E20025",
+    "composerIcon": "./assets/coto-digital-small.svg",
+    "logo": "./assets/coto-digital-logo.svg",
+    "screenshots": []
+  }
+}
